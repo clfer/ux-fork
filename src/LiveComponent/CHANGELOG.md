@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 3.9.0
+
+- Reset the fields missing from the `format` of a date `LiveProp` when hydrating it, instead of taking them from the current time: a date-only format now gives midnight
+
 ## 3.8
 
 - Add `LiveResponse::noRender()` to update the state of a component from a `LiveAction` without rendering its template

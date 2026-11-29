@@ -1718,7 +1718,7 @@ final class LiveComponentHydratorTest extends KernelTestCase
                 public function hydrateDate($data)
                 {
                     return \DateTime::createFromFormat(
-                        'Y-m-d',
+                        '!Y-m-d',
                         \sprintf('%s-%s-%s', $data['year'], $data['month'], $data['day'])
                     );
                 }
@@ -1759,7 +1759,7 @@ final class LiveComponentHydratorTest extends KernelTestCase
                      'createdAt' => '2024. 04. 06.',
                  ])
                  ->assertObjectAfterHydration(static function (object $object) {
-                     self::assertSame('2024. 04. 06.', $object->createdAt->format('Y. m. d.'));
+                     self::assertSame('2024. 04. 06. 00:00:00', $object->createdAt->format('Y. m. d. H:i:s'));
                  })
             ;
         }];
