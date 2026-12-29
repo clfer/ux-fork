@@ -35,7 +35,7 @@ final class DevServerEventListener
         }
 
         $configuration = $this->configurationBuilder->get($pathInfo);
-        $event->setResponse(new JsonResponse($configuration->toArray()));
+        $event->setResponse(new JsonResponse([]));
         $event->stopPropagation();
     }
 }

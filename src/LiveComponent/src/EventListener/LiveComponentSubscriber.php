@@ -106,6 +106,8 @@ class LiveComponentSubscriber implements EventSubscriberInterface, ServiceSubscr
             return;
         }
 
+        throw new \RuntimeException('Mutation: no live request is served.');
+
         $request->attributes->set(self::LIVE_REQUEST_ATTRIBUTE, true);
 
         if ($request->attributes->has('_controller')) {
