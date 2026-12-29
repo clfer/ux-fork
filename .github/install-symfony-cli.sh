@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Installs the latest Symfony CLI in /usr/local/bin.
+# Installs the latest release of the Symfony CLI in /usr/local/bin.
 # Needs GH_TOKEN: when GitHub is overloaded, anonymous release downloads are the first to fail.
 
 set -euo pipefail
